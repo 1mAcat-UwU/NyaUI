@@ -23,10 +23,10 @@ See the [LICENSE](LICENSE) file for the full license text.
 
 ## Features
 
+- Discord RPC
 - Dynamic Island
-- HUD
 - Configurable UI settings
-- Third-party Client development support
+- Third party Client development support
 - and others...
 
 ## Installation
