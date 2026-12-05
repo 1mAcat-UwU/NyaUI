@@ -23,8 +23,8 @@ NyaUI 的 UI 源碼採用 **GNU General Public License v3.0（GPL-3.0）** 授�
 
 ## 功能特色
 
+- Discord RPC
 - 靈動島
-- HUD
 - 可自訂 UI 設定
 - 支援第三方 Client 開發
 - 等...
